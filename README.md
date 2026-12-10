@@ -96,8 +96,8 @@ It will open up Bonusly and take you to a page asking you to authorize Codex to 
 | Skill | Use it when… |
 |-------|--------------|
 | `manage-awards` | Creating, updating, reviewing, or retiring custom awards. |
-| `participation-report` | Pulling recognition participation rates by department, location, or manager team. |
-| `admin-mcp-usage` | Reporting on MCP tool usage — call counts, most-used tools, or per-date breakdowns. |
+| `participation-report` | Pulling recognition participation rates by department or location. |
+| `admin-mcp-usage` | Reporting on MCP tool usage — call counts, most-used tools, or per-date breakdowns by tool. |
 
 # Development
 

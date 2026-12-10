@@ -7,7 +7,7 @@ This skill helps surface recognition blind spots — the people who keep doing g
 Start by asking what scope the user wants:
 * **My direct reports** — just the people they manage
 * **A specific department** — everyone in one org unit
-* **A manager's team** — their direct reports and/or the whole reporting tree
+* **A manager's team** — the people under one manager, when the user is that manager or an admin asking about that team
 * **Company-wide** — a high-level participation view
 
 **For direct reports:** call `me` then `getDirectReports` to get the team's IDs. Then call `adminUsersLastRecognized` with those IDs to get the last recognition date for each person.
@@ -16,9 +16,7 @@ Start by asking what scope the user wants:
 
 **For company-wide or department-level summary rates:** call `adminParticipationReport` with `view: 'giving_and_receiving'` and the relevant date range. This gives participation percentages by group without enumerating every individual.
 
-**For a per-manager breakdown** (who's leaving their reports unrecognized): call `adminParticipationReport` with `view: 'managers_and_teams'`.
-
-Present results ranked by most overdue first — users with a `null` last-recognized date at the top, then sorted by oldest date. Be concrete: "Jordan hasn't received recognition in 47 days."
+Present the people as a plain list in alphabetical order, not ranked by how long they've waited, and don't score, rank, or compare individuals or managers. Use the last-recognized date only to decide who belongs on the list (no recognition in the chosen window); leave out per-person day counts. A team-level total is fine: "6 of the 14 people in Support haven't been recognized in the last 30 days."
 
 After surfacing the list, offer to take action: "Would you like to recognize any of these people now?" and transition into the `give-recognition` or `recognize-my-team` workflow.
 
