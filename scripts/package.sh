@@ -37,6 +37,10 @@ trap 'rm -rf "$CLAUDE_STAGING" "${CODEX_STAGING:-}"' EXIT
 
 mkdir -p "$CLAUDE_STAGING/.claude-plugin"
 cp "$PLUGIN_JSON" "$CLAUDE_STAGING/.claude-plugin/plugin.json"
+# Ship the directory icon with the plugin when there is one.
+for icon in "$REPO_ROOT"/.claude-plugin/icon.png "$REPO_ROOT"/.claude-plugin/icon.jpg; do
+  [ -f "$icon" ] && cp "$icon" "$CLAUDE_STAGING/.claude-plugin/"
+done
 cp "$REPO_ROOT/README.md" "$CLAUDE_STAGING/README.md"
 copy_skills "$CLAUDE_STAGING"
 build_zip "$DIST_DIR/bonusly-claude-${PLUGIN_VERSION}.zip" "$CLAUDE_STAGING"
