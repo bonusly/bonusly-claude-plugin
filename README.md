@@ -78,7 +78,7 @@ It will open up Bonusly and take you to a page asking you to authorize Codex to 
 |-------|--------------|
 | `my-redemptions` | Seeing your own reward redemptions — status, claim links, or whether a redemption went through. |
 | `process-redemptions` | An admin reviews the redemption queue — approving, declining, fulfilling, or refunding requests. |
-| `rewards-spend-report` | Read-only reporting on reward spend — totals and detail by department or country. |
+| `rewards-spend-report` | Read-only reporting on reward spend — totals and detail by department or country — and custom reward stock, including sold-out rewards that are still enabled. |
 | `claim-incentive` | Claiming a claimable award ("incentive") for yourself — a self-service achievement, milestone, or perk you've earned. |
 
 ## People & org admin
