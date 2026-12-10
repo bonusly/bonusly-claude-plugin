@@ -31,7 +31,7 @@ The report pages with `page` and `per_page` (default 20, maximum 50). Follow `pa
 
 If currency or company context would help frame the numbers, call `getCompany`. `listDepartments` or `listLocations` can help identify values to filter by; the totals report's `filters` combines properties with AND and values within a property with OR.
 
-Present results clearly. Distinguish reward face value, monetary spend/debits, credit-card contributions, and points; preserve the currency and units returned with each value. Rank or highlight outliers — "the Sales department accounts for 41% of reward spend this month" is more useful than a raw table. Use report-provided full-population totals rather than re-summing page subtotals.
+Present results clearly. Distinguish reward face value, monetary spend/debits, credit-card contributions, and points; preserve the currency and units returned with each value. Highlight outliers among groups such as departments or countries — "the Sales department accounts for 41% of reward spend this month" is more useful than a raw table. Don't rank or compare named people by how much they redeem; per-user totals are for looking up one person or for totals, not for leaderboards. Use report-provided full-population totals rather than re-summing page subtotals.
 
 If the user then wants to act on specific pending redemptions they see in the report, offer to hand off to the `process-redemptions` workflow.
 
